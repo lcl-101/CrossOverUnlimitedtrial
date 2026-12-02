@@ -43,6 +43,9 @@
 2. 将解压出的 `CrossOverHelper.app` 拖入您的 `/Applications`（应用程序）文件夹中。
 3. 双击运行即可。
 
+#### 网盘
+链接：https://pan.quark.cn/s/a7c4369d4f2b
+
 #### 应用程序“CrossOverHelper”无法打开
 执行下面命令
 ```
